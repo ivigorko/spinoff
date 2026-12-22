@@ -550,7 +550,6 @@ p, h1, h2, figure { margin: 0; }
   .map-address .place-actions { margin-top: 9px; }
 
   .visit-intro h1 br { display: none; }
-  .visit-intro h1 em::before { content: " "; }
   .visit-address { margin-right: 0; }
   .visit-detail { min-height: 0; padding-top: 13px; }
   .visit-photo-stack { min-height: 0; height: clamp(205px, 61vw, 380px); }
