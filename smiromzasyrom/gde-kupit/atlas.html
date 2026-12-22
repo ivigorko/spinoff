@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Сырная география · С миром за сыром</title>
+<link rel="stylesheet" href="./assets/site-header.css">
+<link rel="stylesheet" href="./assets/site-footer.css">
+
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="./assets/brand-cheese.png" type="image/png">
+<script src="./site-shell.js" defer></script>
+
+<script src="./locations.js" defer></script>
+<script src="./map-extent.js" defer></script>
+<script src="./stores.js" defer></script>
+</head>
+<body class="store-page atlas-page">
+<a class="skip-link" href="#store-main">К поиску магазинов</a>
+<div data-site-header></div>
+<main id="store-main" class="store-main" data-variant="atlas">
+<p class="sr-only" role="status" data-announcer></p>
+<section class="atlas-band" aria-labelledby="stores-title">
+    <div class="frame atlas-layout">
+      <div class="atlas-intro">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>Фирменные лавки</p>
+        <h1 id="stores-title">Где купить<br><em>наши сыры</em></h1>
+        <div data-search></div>
+        <nav class="quick-picks" aria-label="Фирменные лавки" data-quick></nav>
+      </div>
+      <div class="atlas-address detail-surface" data-detail></div>
+      <figure class="atlas-figure">
+        <div class="atlas-chart" aria-label="Обзорная карта сырных лавок">
+          <img src="./assets/atlas.webp" alt="" width="1830" height="1120" fetchpriority="high">
+          <span class="atlas-sea atlas-sea-black" aria-hidden="true">Чёрное море</span>
+          <span class="atlas-sea atlas-sea-azov" aria-hidden="true">Азовское море</span>
+          <div class="atlas-pin-layer" data-atlas-pins></div>
+        </div>
+        <figcaption><span data-atlas-legend>Крым и Краснодарский край</span><small>Геоданные Natural Earth</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="delivery-band" aria-label="Заказ с доставкой">
+    <div class="frame delivery-body">
+      <img class="delivery-wedge" alt="" src="./assets/brand-cheese.png" width="46" height="46">
+      <div><h2>Удобнее заказать домой?</h2><p>Выберите сыры в каталоге и проверьте условия доставки для вашего города.</p></div>
+      <a class="text-link" href="https://smiromzasyrom.ru/about/delivery/">Условия доставки</a>
+    </div>
+  </section>
+  <noscript><p class="frame noscript-note">Адреса лавок и маршруты доступны на странице <a href="https://smiromzasyrom.ru/about/contacts/">«Контакты»</a>.</p></noscript>
+</main>
+<div data-site-footer></div>
+</body>
+</html>
